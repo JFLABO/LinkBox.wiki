@@ -1,0 +1,1 @@
+![集金・募金のお知らせ](https://github.com/JFLABO/LinkBox/blob/master/data/images/LFLABO_Money.png?raw=true)
